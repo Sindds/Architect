@@ -44,11 +44,10 @@ export const AdminLoginModal: React.FC = () => {
           exit={{ opacity: 0, scale: 0.95, y: 15 }}
           className="relative w-full max-w-md bg-[#111315] text-stone-100 rounded-3xl border border-stone-800 shadow-2xl p-6 sm:p-8 font-sans overflow-hidden"
         >
-          {/* Subtle Ambient Glow */}
+
           <div className="absolute -top-24 -left-24 w-48 h-48 bg-[#fc3f1d]/15 rounded-full blur-3xl pointer-events-none" />
           <div className="absolute -bottom-24 -right-24 w-48 h-48 bg-[#5B7E9F]/15 rounded-full blur-3xl pointer-events-none" />
 
-          {/* Close button */}
           <button
             type="button"
             onClick={closeLoginModal}
@@ -58,7 +57,6 @@ export const AdminLoginModal: React.FC = () => {
             <X className="w-4 h-4" />
           </button>
 
-          {/* Header */}
           <div className="text-center space-y-3 mb-6">
             <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-[#fc3f1d]/20 to-[#5B7E9F]/20 border border-white/10 mx-auto flex items-center justify-center shadow-inner">
               <Lock className="w-6 h-6 text-[#fc3f1d]" />
@@ -78,7 +76,6 @@ export const AdminLoginModal: React.FC = () => {
             </p>
           </div>
 
-          {/* Login Form */}
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
               <div className="flex items-center justify-between mb-1.5 font-mono text-xs">
@@ -137,7 +134,6 @@ export const AdminLoginModal: React.FC = () => {
             </button>
           </form>
 
-          {/* Info on .env configuration */}
           <div className="mt-6 pt-5 border-t border-stone-800/80 space-y-2 text-[11px] font-mono text-stone-400">
             <div className="flex items-start gap-2 bg-stone-900/60 p-3 rounded-xl border border-stone-800">
               <FileCode className="w-4 h-4 text-[#7EA2C4] shrink-0 mt-0.5" />

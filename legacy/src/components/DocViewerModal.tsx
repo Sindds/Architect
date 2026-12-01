@@ -47,7 +47,7 @@ export const DocViewerModal: React.FC = () => {
             className="relative w-full max-w-2xl bg-white dark:bg-[#14171A] border border-stone-200 dark:border-stone-800 rounded-3xl p-6 sm:p-8 shadow-2xl overflow-hidden my-auto space-y-6"
             onClick={(e) => e.stopPropagation()}
           >
-          {/* Close Button */}
+
           <button
             onClick={closeDocViewer}
             className="absolute top-5 right-5 p-2 rounded-full bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300 hover:bg-stone-200 dark:hover:bg-stone-700 transition"
@@ -56,7 +56,6 @@ export const DocViewerModal: React.FC = () => {
             <X className="w-5 h-5" />
           </button>
 
-          {/* Header */}
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#5B7E9F]/10 dark:bg-[#7EA2C4]/15 text-[#5B7E9F] dark:text-[#7EA2C4] font-mono text-xs uppercase font-bold mb-2">
               <Shield className="w-3.5 h-3.5" />
@@ -70,7 +69,6 @@ export const DocViewerModal: React.FC = () => {
             </p>
           </div>
 
-          {/* Document Preview Frame */}
           <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-900">
             <LazyImage
               src={docViewerDoc.previewImage}
@@ -92,12 +90,10 @@ export const DocViewerModal: React.FC = () => {
             </div>
           </div>
 
-          {/* Guarantee clause notice */}
           <div className="p-4 rounded-2xl bg-stone-50 dark:bg-stone-900/60 border border-stone-200 dark:border-stone-800 text-xs font-mono text-stone-600 dark:text-stone-300 leading-relaxed">
             {t.documents.legalNotice}
           </div>
 
-          {/* Actions */}
           <div className="flex flex-col sm:flex-row gap-3 pt-2">
             <button
               onClick={handleDownload}

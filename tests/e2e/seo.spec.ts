@@ -9,7 +9,6 @@ import { minCalc, projectPrice } from '@/lib/pricing'
 const PROJECT_COUNT = 4
 const PROJECT_NAMES = ['NORDIC', 'VISTA', 'CHALET', 'TITAN']
 
-// SEO для поисковиков (Яндекс, Google), роботов и ИИ-ассистентов (решение заказчика 19.10.2026: индексация открыта).
 
 const meta = (html: string, attr: 'name' | 'property', key: string) =>
   html.match(new RegExp(`<meta[^>]*${attr}="${key}"[^>]*content="([^"]*)"`))?.[1] ?? html.match(new RegExp(`<meta[^>]*content="([^"]*)"[^>]*${attr}="${key}"`))?.[1]

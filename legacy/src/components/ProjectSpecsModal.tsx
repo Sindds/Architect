@@ -48,7 +48,7 @@ export const ProjectSpecsModal: React.FC<ProjectSpecsModalProps> = ({
         className="relative w-full max-w-4xl bg-white dark:bg-[#12151c] rounded-3xl border border-stone-200 dark:border-stone-800 shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Modal Header */}
+
         <div className="flex items-center justify-between p-5 sm:p-6 border-b border-stone-200 dark:border-stone-800 sticky top-0 bg-white/95 dark:bg-[#12151c]/95 backdrop-blur-md z-10">
           <div>
             <span className="font-mono text-xs text-sky-600 dark:text-sky-400 font-bold uppercase tracking-wider">
@@ -67,9 +67,8 @@ export const ProjectSpecsModal: React.FC<ProjectSpecsModalProps> = ({
           </button>
         </div>
 
-        {/* Modal Body */}
         <div className="p-5 sm:p-8 overflow-y-auto space-y-6">
-          {/* Dual Image Gallery */}
+
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
             <div className="rounded-2xl overflow-hidden aspect-[4/3] bg-stone-100 dark:bg-stone-800 shadow-sm relative">
               <LazyImage
@@ -95,7 +94,6 @@ export const ProjectSpecsModal: React.FC<ProjectSpecsModalProps> = ({
             </div>
           </div>
 
-          {/* Quick Metrics Bar */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 p-4 rounded-2xl bg-stone-50 dark:bg-stone-900/60 border border-stone-200/80 dark:border-stone-800/80 font-mono text-xs">
             <div>
               <span className="text-stone-500 dark:text-stone-400 block uppercase text-[10px]">
@@ -131,7 +129,6 @@ export const ProjectSpecsModal: React.FC<ProjectSpecsModalProps> = ({
             </div>
           </div>
 
-          {/* Detailed Engineering Specifications */}
           <div className="space-y-3">
             <h4 className="font-display font-bold text-sm uppercase tracking-wider text-neutral-900 dark:text-white">
               Конструктивные узлы и материалы
@@ -175,7 +172,6 @@ export const ProjectSpecsModal: React.FC<ProjectSpecsModalProps> = ({
             </div>
           </div>
 
-          {/* Features Highlights */}
           <div className="space-y-3">
             <h4 className="font-display font-bold text-sm uppercase tracking-wider text-neutral-900 dark:text-white">
               {t.projects.keyHighlights}
@@ -191,7 +187,6 @@ export const ProjectSpecsModal: React.FC<ProjectSpecsModalProps> = ({
           </div>
         </div>
 
-        {/* Modal Footer Actions */}
         <div className="p-5 sm:p-6 border-t border-stone-200 dark:border-stone-800 bg-stone-50 dark:bg-stone-900/80 flex flex-wrap items-center justify-between gap-3">
           <button
             onClick={() => {

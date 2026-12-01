@@ -4,7 +4,7 @@ import localFont from 'next/font/local'
 // Onest — текст, Manrope — заголовки (гротеск с кириллицей вместо Space Grotesk у образца),
 // JetBrains Mono — метки. Один файл на семейство: кириллица, латиница, знаки ₽ и №, толщины 400–700.
 // Три файла ≈ 74 КБ вместо девяти срезов ≈ 200 КБ: телефон быстрее показывает первый экран.
-// Как собраны файлы — scripts/subset-fonts.py. Кириллица проверена (правило 10 CLAUDE.md).
+// Как собраны файлы — scripts/subset-fonts.py.
 
 export const onest = localFont({
   src: '../fonts/onest-wght.woff2',

@@ -65,7 +65,7 @@ export const Preloader: React.FC = () => {
           }}
           className="fixed inset-0 z-[99999] flex flex-col items-center justify-center bg-[#0B0C0E] text-white select-none px-6"
         >
-          {/* Subtle architectural blueprint grid in background */}
+
           <div
             className="absolute inset-0 opacity-[0.04] pointer-events-none"
             style={{
@@ -76,7 +76,7 @@ export const Preloader: React.FC = () => {
           />
 
           <div className="relative z-10 w-full max-w-sm flex flex-col items-center text-center space-y-6">
-            {/* Spinning Compass Icon */}
+
             <motion.div
               animate={{ rotate: 360 }}
               transition={{ duration: 8, repeat: Infinity, ease: 'linear' }}
@@ -85,7 +85,6 @@ export const Preloader: React.FC = () => {
               <Compass className="w-7 h-7" />
             </motion.div>
 
-            {/* Brand Title */}
             <div className="space-y-1.5">
               <motion.h1
                 initial={{ opacity: 0, y: 10 }}
@@ -102,7 +101,6 @@ export const Preloader: React.FC = () => {
               </div>
             </div>
 
-            {/* Progress Bar Container */}
             <div className="w-full space-y-2 pt-2">
               <div className="w-full h-1 bg-white/10 rounded-full overflow-hidden">
                 <motion.div
@@ -112,7 +110,6 @@ export const Preloader: React.FC = () => {
                 />
               </div>
 
-              {/* Status and Percentage */}
               <div className="flex justify-between items-center text-[10px] font-mono text-stone-400 uppercase tracking-wider">
                 <span>
                   {progress < 40

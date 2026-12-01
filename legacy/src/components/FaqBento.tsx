@@ -17,7 +17,7 @@ export const FaqBento: React.FC = () => {
       id="faq"
       className="w-full py-16 sm:py-24 px-4 sm:px-6 md:px-8 max-w-7xl mx-auto border-t border-stone-200/80 dark:border-stone-800/80"
     >
-      {/* 12-Col Section Header */}
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-12 sm:mb-16">
         <motion.div
           initial={{ opacity: 0, x: -30 }}
@@ -50,10 +50,8 @@ export const FaqBento: React.FC = () => {
         </motion.div>
       </div>
 
-      {/* Bento Grid: Left Consultation Box + Right Accordions */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
-        
-        {/* Left Side Bento Card (4 cols) */}
+
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -104,7 +102,6 @@ export const FaqBento: React.FC = () => {
           </div>
         </motion.div>
 
-        {/* Right Side Accordion List (8 cols) */}
         <div className="lg:col-span-8 space-y-3">
           {FAQ_ITEMS.map((item, idx) => {
             const isOpen = openId === item.id;

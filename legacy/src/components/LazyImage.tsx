@@ -100,7 +100,7 @@ export const LazyImage: React.FC<LazyImageProps> = ({
       ref={wrapperRef}
       className={`relative overflow-hidden ${aspectRatio || ''} ${wrapperClassName}`}
     >
-      {/* Skeleton placeholder shown while image is loading */}
+
       {!isLoaded && !hasError && (
         <div className="absolute inset-0 z-0">
           <Skeleton className="w-full h-full rounded-[inherit]" variant="rectangular" />
@@ -110,7 +110,6 @@ export const LazyImage: React.FC<LazyImageProps> = ({
         </div>
       )}
 
-      {/* Actual image rendered when in proximity or priority */}
       {inViewportRange && (
         <img
           ref={imgRef}
@@ -128,7 +127,6 @@ export const LazyImage: React.FC<LazyImageProps> = ({
         />
       )}
 
-      {/* Fallback container if image fails to load */}
       {hasError && (
         <div className="absolute inset-0 flex flex-col items-center justify-center bg-stone-100 dark:bg-stone-900 text-stone-400 p-4 text-center">
           <ImageIcon className="w-8 h-8 mb-2 opacity-50" />

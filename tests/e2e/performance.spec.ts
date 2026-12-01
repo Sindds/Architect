@@ -40,11 +40,14 @@ test('на сенсорном экране нет анимаций, привяз
   await page.evaluate(() => window.scrollBy(0, 1600))
   await page.waitForTimeout(1200) // переходы появления закончились
   const cdp = await page.context().newCDPSession(page)
-  await cdp.send('LayerTree.enable')
-  const layers = await new Promise<{ drawsContent: boolean }[]>((resolve) => {
-    cdp.on('LayerTree.layerTreeDidChange', (e) => e.layers && resolve(e.layers))
-    void page.evaluate(() => window.scrollBy(0, 2))
+  const layerUpdate = new Promise<{ drawsContent: boolean }[]>((resolve) => {
+    cdp.on('LayerTree.layerTreeDidChange', (event) => {
+      if (event.layers) resolve(event.layers)
+    })
   })
+  await cdp.send('LayerTree.enable')
+  await page.evaluate(() => window.scrollBy(0, 2))
+  const layers = await layerUpdate
   expect(layers.filter((l) => l.drawsContent).length).toBeLessThanOrEqual(15)
 })
 

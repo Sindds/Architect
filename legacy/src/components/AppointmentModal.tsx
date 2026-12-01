@@ -85,7 +85,7 @@ export const AppointmentModal: React.FC = () => {
             className="relative w-full max-w-xl bg-white dark:bg-[#14171A] border border-stone-200 dark:border-stone-800 rounded-3xl p-6 sm:p-8 shadow-2xl overflow-hidden my-auto"
             onClick={(e) => e.stopPropagation()}
           >
-          {/* Close Button */}
+
           <button
             onClick={handleClose}
             className="absolute top-5 right-5 p-2 rounded-full bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300 hover:bg-stone-200 dark:hover:bg-stone-700 transition"
@@ -116,7 +116,7 @@ export const AppointmentModal: React.FC = () => {
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-5">
-              {/* Header */}
+
               <div>
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#5B7E9F]/10 dark:bg-[#7EA2C4]/15 text-[#5B7E9F] dark:text-[#7EA2C4] font-mono text-[10px] uppercase font-bold mb-2">
                   <Calendar className="w-3 h-3" />
@@ -130,7 +130,6 @@ export const AppointmentModal: React.FC = () => {
                 </p>
               </div>
 
-              {/* Format Selection */}
               <div className="space-y-2">
                 <label className="block text-xs font-mono uppercase text-stone-600 dark:text-stone-300">
                   {t.appointment.selectFormat}
@@ -177,7 +176,6 @@ export const AppointmentModal: React.FC = () => {
                 </div>
               </div>
 
-              {/* Date & Time Grid */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <label className="block text-xs font-mono uppercase text-stone-500 mb-1">
@@ -208,7 +206,6 @@ export const AppointmentModal: React.FC = () => {
                 </div>
               </div>
 
-              {/* Client Info Inputs */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <label className="block text-xs font-mono uppercase text-stone-500 mb-1">
@@ -265,7 +262,6 @@ export const AppointmentModal: React.FC = () => {
                 />
               </div>
 
-              {/* Submit CTA */}
               <button
                 type="submit"
                 disabled={submitting}

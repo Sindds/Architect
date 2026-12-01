@@ -47,7 +47,7 @@ describe('PDF сметы', () => {
     writeFileSync(file, pdf)
     const text = execFileSync('pdftotext', ['-layout', file, '-'], { encoding: 'utf8' }).replace(/ /g, ' ')
     const total = estimateFor({ ...INPUT, ...smetaLayout(INPUT.area) }).total
-    expect(text).toContain('Предварительная смета № 48213')
+    expect(text).toMatch(/Предварительная\s+смета № 48213/)
     expect(text).toContain(formatRub(total).replace(/ /g, ' '))
     expect(text).toContain('Раздел 1.')
     expect(text).toContain('Оплата по этапам')

@@ -18,7 +18,7 @@ export const RealCasesSection: React.FC = () => {
 
   return (
     <section id="cases" className="py-20 sm:py-28 px-4 sm:px-6 md:px-8 max-w-[1500px] mx-auto w-full">
-      {/* Section Header with smooth entrance and exit animations */}
+
       <motion.div
         initial={{ opacity: 0, y: 35 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -40,7 +40,6 @@ export const RealCasesSection: React.FC = () => {
         </p>
       </motion.div>
 
-      {/* Case Selector Pills */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -66,7 +65,6 @@ export const RealCasesSection: React.FC = () => {
         ))}
       </motion.div>
 
-      {/* Main Active Case Showcase Bento */}
       <AnimatePresence mode="wait">
         <motion.div
           key={currentCase.id}
@@ -76,9 +74,9 @@ export const RealCasesSection: React.FC = () => {
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 bg-stone-50 dark:bg-[#14171A] border border-stone-200 dark:border-stone-800 rounded-3xl p-5 sm:p-8 md:p-10 shadow-xl overflow-hidden"
         >
-          {/* Left Column: Visual Media with Mode Tabs */}
+
           <div className="lg:col-span-7 flex flex-col justify-between space-y-5">
-            {/* View Mode Tabs */}
+
             <div className="flex items-center gap-1.5 sm:gap-2 bg-stone-200/70 dark:bg-stone-800/70 p-1 sm:p-1.5 rounded-2xl max-w-full overflow-x-auto no-scrollbar">
               <button
                 onClick={() => setActiveTab('overview')}
@@ -122,7 +120,6 @@ export const RealCasesSection: React.FC = () => {
               </button>
             </div>
 
-            {/* Media Display Area */}
             <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-stone-200 dark:border-stone-800 bg-black/10">
               <AnimatePresence mode="wait">
                 {activeTab === 'overview' && (
@@ -211,14 +208,12 @@ export const RealCasesSection: React.FC = () => {
                 )}
               </AnimatePresence>
 
-              {/* Status Badge */}
               <div className="absolute top-4 left-4 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/75 backdrop-blur-md border border-white/20 text-white font-mono text-[11px] uppercase tracking-wider">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
                 <span>{currentCase.verifiedBadge[language]}</span>
               </div>
             </div>
 
-            {/* Client Testimonial Card */}
             <div className="p-4 sm:p-5 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 shadow-sm">
               <p className="text-xs sm:text-sm text-stone-700 dark:text-stone-300 italic leading-relaxed">
                 {currentCase.clientQuote[language]}
@@ -226,7 +221,6 @@ export const RealCasesSection: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Column: Case Data, Economics, Specs & Action */}
           <div className="lg:col-span-5 flex flex-col justify-between space-y-6">
             <div className="space-y-4">
               <div>
@@ -238,7 +232,6 @@ export const RealCasesSection: React.FC = () => {
                 </h3>
               </div>
 
-              {/* Key Quick Stats */}
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
                 <div className="p-3.5 rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800">
                   <div className="font-mono text-[10px] text-stone-500 uppercase">{t.cases.labelArea}</div>
@@ -262,7 +255,6 @@ export const RealCasesSection: React.FC = () => {
                 </div>
               </div>
 
-              {/* Turnkey Actual Budget with Currency Conversion */}
               <div className="p-4 sm:p-5 rounded-2xl bg-neutral-900 text-white border border-neutral-800 shadow-md">
                 <div className="font-mono text-[11px] text-stone-400 uppercase tracking-wider">
                   {t.cases.labelActualCost}
@@ -276,7 +268,6 @@ export const RealCasesSection: React.FC = () => {
                 </div>
               </div>
 
-              {/* Engineering Highlights List */}
               <div className="space-y-2 pt-2">
                 <div className="font-mono text-xs uppercase tracking-wider text-stone-500">
                   {language === 'ru' ? 'Инженерные узлы объекта:' : 'Constructive highlights:'}
@@ -292,7 +283,6 @@ export const RealCasesSection: React.FC = () => {
               </div>
             </div>
 
-            {/* Action CTA */}
             <div className="pt-4 border-t border-stone-200 dark:border-stone-800 flex flex-col sm:flex-row gap-3">
               <button
                 onClick={() =>

@@ -22,7 +22,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
 
   const [activeTab, setActiveTab] = useState<'config' | 'quiz'>('config');
 
-  // Configurator state
   const [area, setArea] = useState<number>(initialArea);
   const [terraceArea, setTerraceArea] = useState<number>(50);
   const [style, setStyle] = useState<string>(initialStyle);
@@ -109,7 +108,7 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
       id="calculator"
       className="w-full py-16 sm:py-24 px-4 sm:px-6 md:px-8 max-w-7xl mx-auto border-t border-stone-200/80 dark:border-stone-800/80"
     >
-      {/* 12-Col Section Header with smooth entrance/exit animation */}
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-10 sm:mb-14">
         <motion.div
           initial={{ opacity: 0, x: -25 }}
@@ -138,7 +137,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
               {t.calculator.title}
             </h2>
 
-            {/* Mode Switcher */}
             <div className="inline-flex p-1 rounded-full bg-stone-100 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 shrink-0 shadow-xs">
               <button
                 onClick={() => setActiveTab('config')}
@@ -169,7 +167,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
         </motion.div>
       </div>
 
-      {/* Main Architectural Estimator Card with Expressive Entrance */}
       <motion.div
         initial={{ opacity: 0, y: 35 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -188,9 +185,9 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
               transition={{ duration: 0.35, ease: 'easeOut' }}
               className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"
             >
-              {/* Left Controls (7 cols) */}
+
               <div className="lg:col-span-7 space-y-8">
-                {/* Slider: Living Area */}
+
                 <div className="space-y-3">
                   <div className="flex justify-between items-baseline">
                     <label className="font-mono text-xs uppercase font-bold text-neutral-900 dark:text-white tracking-wider">
@@ -219,7 +216,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
                   </div>
                 </div>
 
-                {/* Slider: Covered Terrace */}
                 <div className="space-y-3">
                   <div className="flex justify-between items-baseline">
                     <label className="font-mono text-xs uppercase font-bold text-neutral-900 dark:text-white tracking-wider">
@@ -248,7 +244,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
                   </div>
                 </div>
 
-                {/* Architectural Style Selector */}
                 <div className="space-y-3">
                   <label className="font-mono text-xs uppercase font-bold text-neutral-900 dark:text-white tracking-wider block">
                     {t.calculator.archStyle}:
@@ -278,7 +273,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
                   </div>
                 </div>
 
-                {/* Package Tier */}
                 <div className="space-y-3">
                   <label className="font-mono text-xs uppercase font-bold text-neutral-900 dark:text-white tracking-wider block">
                     {t.calculator.packageTier}:
@@ -324,7 +318,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
                   </div>
                 </div>
 
-                {/* Premium Add-on Checkboxes */}
                 <div className="space-y-3 pt-2">
                   <label className="font-mono text-xs uppercase font-bold text-neutral-900 dark:text-white tracking-wider block">
                     {t.calculator.extraOptions}:
@@ -369,7 +362,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
                 </div>
               </div>
 
-              {/* Right Summary (5 cols) */}
               <div className="lg:col-span-5 p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#0E1012] border border-stone-200 dark:border-stone-800 shadow-2xl space-y-6">
                 <div>
                   <span className="font-mono text-xs uppercase tracking-wider text-[#5B7E9F] dark:text-[#7EA2C4] font-bold block mb-1">
@@ -391,7 +383,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
                   </div>
                 </div>
 
-                {/* Estimate Details */}
                 <div className="space-y-3 pt-4 border-t border-stone-200 dark:border-stone-800 text-xs font-mono">
                   <div className="flex justify-between py-1">
                     <span className="text-stone-500">{t.calculator.estTimeline}:</span>
@@ -417,7 +408,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
                   </div>
                 </div>
 
-                {/* Bonus Voucher Callout */}
                 <div className="p-4 rounded-2xl bg-stone-50 dark:bg-stone-900/60 border border-stone-200 dark:border-stone-800 text-xs space-y-1">
                   <div className="flex items-center gap-1.5 font-bold font-mono text-neutral-900 dark:text-white">
                     <Sparkles className="w-4 h-4 text-[#5B7E9F]" />
@@ -428,7 +418,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
                   </p>
                 </div>
 
-                {/* Submit CTA Button */}
                 <motion.button
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.96 }}
@@ -467,7 +456,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
                 </span>
               </div>
 
-              {/* Quiz Options Animated Steps */}
               <AnimatePresence mode="wait">
                 <motion.div
                   key={quizStep}
@@ -563,7 +551,6 @@ export const CalculatorBento: React.FC<CalculatorBentoProps> = ({
                 </motion.div>
               </AnimatePresence>
 
-              {/* Quiz Navigation Buttons */}
               <div className="flex items-center justify-between pt-6 border-t border-stone-200 dark:border-stone-800">
                 <button
                   type="button"

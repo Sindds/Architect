@@ -15,7 +15,7 @@ export const EngineeringBento: React.FC = () => {
       id="engineering"
       className="w-full py-16 sm:py-24 px-4 sm:px-6 md:px-8 max-w-7xl mx-auto border-t border-stone-200/80 dark:border-stone-800/80"
     >
-      {/* 12-Col Section Header */}
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-12 sm:mb-16">
         <motion.div
           initial={{ opacity: 0, x: -20 }}
@@ -48,7 +48,6 @@ export const EngineeringBento: React.FC = () => {
         </motion.div>
       </div>
 
-      {/* 6-Card Architectural Bento Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
         {engineering.pillars.map((pillar, idx) => (
           <motion.div
@@ -83,7 +82,6 @@ export const EngineeringBento: React.FC = () => {
               </p>
             </div>
 
-            {/* Metric pill */}
             <div className="mt-6 pt-4 border-t border-stone-200/70 dark:border-stone-800/80 flex items-center justify-between text-xs font-mono">
               <span className="text-stone-500 dark:text-stone-400 text-[11px] uppercase">
                 {pillar.metricLabel ? pillar.metricLabel[language] : (language === 'ru' ? 'Спецификация:' : 'Tolerance:')}

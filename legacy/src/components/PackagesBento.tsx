@@ -12,7 +12,7 @@ export const PackagesBento: React.FC = () => {
       id="packages"
       className="w-full py-16 sm:py-24 px-4 sm:px-6 md:px-8 max-w-7xl mx-auto border-t border-stone-200/80 dark:border-stone-800/80"
     >
-      {/* 12-Col Section Header */}
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-12 sm:mb-16">
         <motion.div
           initial={{ opacity: 0, x: -20 }}
@@ -45,7 +45,6 @@ export const PackagesBento: React.FC = () => {
         </motion.div>
       </div>
 
-      {/* 3-Column Bento Cards */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
         {PACKAGE_TIERS.map((pkg, idx) => {
           const isFeatured = pkg.isPopular;
@@ -69,14 +68,13 @@ export const PackagesBento: React.FC = () => {
                   : 'bg-stone-50 dark:bg-[#121519] text-neutral-900 dark:text-white border border-stone-200/80 dark:border-stone-800/80 shadow-xs'
               }`}
             >
-              {/* Featured Badge */}
+
               {isFeatured && pkg.badge && (
                 <div className="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-[#5B7E9F] text-white font-mono text-[10px] uppercase font-bold tracking-wider shadow-md">
                   ★ {pkg.badge[language]}
                 </div>
               )}
 
-              {/* Header Info */}
               <div className="space-y-4">
                 <div>
                   <span
@@ -91,7 +89,6 @@ export const PackagesBento: React.FC = () => {
                   </h3>
                 </div>
 
-                {/* Price Display */}
                 <div className="pt-2">
                   <div className="text-2xl sm:text-3xl font-display font-bold">
                     {formattedPrice}{' '}
@@ -109,7 +106,6 @@ export const PackagesBento: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Features Checklist */}
                 <div
                   className={`pt-5 border-t space-y-2.5 ${
                     isFeatured ? 'border-white/15' : 'border-stone-200 dark:border-stone-800'
@@ -137,7 +133,6 @@ export const PackagesBento: React.FC = () => {
                 </div>
               </div>
 
-              {/* Action Button */}
               <div className="pt-8">
                 <motion.button
                   whileTap={{ scale: 0.95 }}

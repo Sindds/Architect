@@ -21,7 +21,7 @@ export const HeroBento: React.FC = () => {
         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
         className="relative w-full min-h-[90vh] sm:min-h-[93vh] rounded-[24px] sm:rounded-[36px] overflow-hidden flex flex-col justify-end p-5 sm:p-8 md:p-12 lg:p-14 pt-24 sm:pt-28 md:pt-32 bg-[#0A0B0D] text-white shadow-2xl border border-white/10"
       >
-        {/* Background Image with Architectural Lighting */}
+
         <motion.img
           key={hero.backgroundImage}
           initial={{ scale: 1.08, opacity: 0.4 }}
@@ -36,10 +36,8 @@ export const HeroBento: React.FC = () => {
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
 
-        {/* Gradient Overlay */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/60 pointer-events-none z-0" />
 
-        {/* Giant Architectural Watermark */}
         <motion.div
           aria-hidden="true"
           initial={{ opacity: 0, y: 30 }}
@@ -50,9 +48,8 @@ export const HeroBento: React.FC = () => {
           {hero.watermarkText || 'ARCLINE ESTATE'}
         </motion.div>
 
-        {/* Bottom Hero Content: Editorial Headline + Actions + Stat Cards */}
         <div className="relative z-10 flex flex-col lg:flex-row lg:items-end justify-between gap-8 sm:gap-12 mt-auto pt-12 sm:pt-20">
-          {/* Left Column: Title & Action CTA */}
+
           <div className="max-w-3xl space-y-4 sm:space-y-6">
             <motion.h1
               initial={{ opacity: 0, y: 25 }}
@@ -103,7 +100,6 @@ export const HeroBento: React.FC = () => {
             </motion.div>
           </div>
 
-          {/* Right Column: Architectural Frosted Glass Stat Cards */}
           <div className="flex flex-col sm:flex-row lg:flex-col gap-3 sm:gap-4 shrink-0 w-full sm:w-auto lg:min-w-[240px]">
             {hero.stats.slice(0, 2).map((stat, idx) => (
               <motion.div

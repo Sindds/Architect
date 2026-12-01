@@ -50,7 +50,6 @@ const RATES: Record<Currency, number> = {
 };
 
 export const ThemeLanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  // 1. Language state with auto-detection & persistence:
   const [language, setLanguageState] = useState<Language>(() => {
     try {
       const saved = localStorage.getItem('arcline_lang');
@@ -83,7 +82,6 @@ export const ThemeLanguageProvider: React.FC<{ children: React.ReactNode }> = ({
     document.documentElement.lang = language;
   }, [language]);
 
-  // 2. Currency State
   const [currency, setCurrencyState] = useState<Currency>(() => {
     try {
       const saved = localStorage.getItem('arcline_currency') as Currency;
@@ -171,7 +169,6 @@ export const ThemeLanguageProvider: React.FC<{ children: React.ReactNode }> = ({
     }
   };
 
-  // 3. Theme state with system preference & persistence
   const [themeMode, setThemeModeState] = useState<ThemeMode>(() => {
     try {
       const saved = localStorage.getItem('arcline_theme');
@@ -233,7 +230,6 @@ export const ThemeLanguageProvider: React.FC<{ children: React.ReactNode }> = ({
     }
   }, [activeTheme]);
 
-  // 4. Client-Side Router for Home / 404
   const [currentPage, setCurrentPage] = useState<'home' | '404'>(() => {
     if (typeof window !== 'undefined') {
       const path = window.location.pathname;
@@ -271,7 +267,6 @@ export const ThemeLanguageProvider: React.FC<{ children: React.ReactNode }> = ({
     }
   };
 
-  // 5. Global Consultation Modal State
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
   const [modalContextNote, setModalContextNote] = useState('');
 
@@ -285,7 +280,6 @@ export const ThemeLanguageProvider: React.FC<{ children: React.ReactNode }> = ({
     setIsContactModalOpen(false);
   };
 
-  // 6. Appointment Booking Modal State (Showroom / Zoom)
   const [isAppointmentModalOpen, setIsAppointmentModalOpen] = useState(false);
   const [appointmentPrefFormat, setAppointmentPrefFormat] = useState('showroom');
 
@@ -299,12 +293,10 @@ export const ThemeLanguageProvider: React.FC<{ children: React.ReactNode }> = ({
     setIsAppointmentModalOpen(false);
   };
 
-  // 7. Privacy Policy Modal State
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   const openPrivacyModal = () => setIsPrivacyModalOpen(true);
   const closePrivacyModal = () => setIsPrivacyModalOpen(false);
 
-  // 8. Document Lightbox Viewer
   const [activeDocViewer, setActiveDocViewer] = useState<TrustDocument | null>(null);
   const openDocViewer = (doc: TrustDocument) => {
     setActiveDocViewer(doc);
@@ -312,7 +304,6 @@ export const ThemeLanguageProvider: React.FC<{ children: React.ReactNode }> = ({
   };
   const closeDocViewer = () => setActiveDocViewer(null);
 
-  // 9. Goal Tracking (Yandex Metrika + Local DataLayer)
   const trackGoal = (goalName: string, params: Record<string, unknown> = {}) => {
     try {
       if (typeof window !== 'undefined') {

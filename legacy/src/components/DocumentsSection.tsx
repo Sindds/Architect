@@ -15,7 +15,7 @@ export const DocumentsSection: React.FC = () => {
 
   return (
     <section id="documents" className="py-20 sm:py-28 px-4 sm:px-6 md:px-8 max-w-[1500px] mx-auto w-full">
-      {/* Header with entrance/exit animation */}
+
       <motion.div
         initial={{ opacity: 0, y: 35 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -37,7 +37,6 @@ export const DocumentsSection: React.FC = () => {
         </p>
       </motion.div>
 
-      {/* Filter Tabs */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -107,7 +106,6 @@ export const DocumentsSection: React.FC = () => {
         </button>
       </motion.div>
 
-      {/* Documents Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {filteredDocs.map((doc, idx) => (
           <motion.div
@@ -119,7 +117,7 @@ export const DocumentsSection: React.FC = () => {
             className="rounded-3xl p-6 bg-stone-50 dark:bg-[#14171A] border border-stone-200 dark:border-stone-800 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between space-y-5"
           >
             <div className="space-y-4">
-              {/* Header Badge */}
+
               <div className="flex items-center justify-between">
                 <span className="px-3 py-1 rounded-full bg-[#5B7E9F]/10 dark:bg-[#7EA2C4]/15 text-[#5B7E9F] dark:text-[#7EA2C4] font-mono text-[10px] sm:text-xs uppercase font-bold">
                   {doc.categoryLabel[language]}
@@ -127,7 +125,6 @@ export const DocumentsSection: React.FC = () => {
                 <span className="font-mono text-[11px] text-stone-400">{doc.fileSize}</span>
               </div>
 
-              {/* Title & Description */}
               <div>
                 <h3 className="font-display font-bold text-lg uppercase text-neutral-900 dark:text-white leading-snug">
                   {doc.title[language]}
@@ -137,7 +134,6 @@ export const DocumentsSection: React.FC = () => {
                 </p>
               </div>
 
-              {/* Meta details */}
               <div className="p-3.5 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 space-y-1.5 text-xs font-mono">
                 <div className="flex justify-between">
                   <span className="text-stone-500">{t.documents.labelReg}:</span>
@@ -158,7 +154,6 @@ export const DocumentsSection: React.FC = () => {
               </div>
             </div>
 
-            {/* Action Buttons */}
             <div className="pt-2 flex items-center gap-2">
               <button
                 onClick={() => openDocViewer(doc)}
@@ -180,7 +175,6 @@ export const DocumentsSection: React.FC = () => {
         ))}
       </div>
 
-      {/* Legal Fixed Price Notice Box */}
       <div className="mt-10 p-5 sm:p-6 rounded-3xl bg-neutral-900 text-white border border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">

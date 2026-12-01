@@ -12,7 +12,6 @@ interface SiteContentContextType {
   toggleEditor: () => void;
   hasCustomOverrides: boolean;
 
-  // Admin Authentication
   isAuthenticated: boolean;
   isLoginModalOpen: boolean;
   openLoginModal: () => void;

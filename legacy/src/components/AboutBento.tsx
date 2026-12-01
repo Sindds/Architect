@@ -12,9 +12,9 @@ export const AboutBento: React.FC = () => {
 
   return (
     <section id="about" className="w-full py-16 sm:py-24 px-4 sm:px-6 md:px-8 max-w-7xl mx-auto">
-      {/* 12-Column Architectural Layout */}
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-        {/* Left Column (3 cols): Monospace Section Marker */}
+
         <motion.div
           initial={{ opacity: 0, x: -25 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -30,9 +30,8 @@ export const AboutBento: React.FC = () => {
           </div>
         </motion.div>
 
-        {/* Right Column (9 cols): Manifesto & Specifications */}
         <div className="lg:col-span-9 space-y-8 sm:space-y-12">
-          {/* Main Architectural Manifesto */}
+
           <motion.h2
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -53,7 +52,6 @@ export const AboutBento: React.FC = () => {
             {about.description[language]}
           </motion.p>
 
-          {/* Key Metrics Row with Hairline Dividers */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -79,7 +77,6 @@ export const AboutBento: React.FC = () => {
             ))}
           </motion.div>
 
-          {/* Architectural Bento Sub-Cards with Dynamic Icons */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
             {about.subCards.map((card, idx) => (
               <motion.div

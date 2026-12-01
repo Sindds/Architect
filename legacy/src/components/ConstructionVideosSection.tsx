@@ -12,7 +12,7 @@ export const ConstructionVideosSection: React.FC = () => {
 
   return (
     <section id="videos" className="py-20 sm:py-28 px-4 sm:px-6 md:px-8 max-w-[1500px] mx-auto w-full">
-      {/* Header with entrance/exit animation */}
+
       <motion.div
         initial={{ opacity: 0, y: 35 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -34,7 +34,6 @@ export const ConstructionVideosSection: React.FC = () => {
         </p>
       </motion.div>
 
-      {/* Video Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
         {CONSTRUCTION_VIDEOS.map((vid, idx) => (
           <motion.div
@@ -45,7 +44,7 @@ export const ConstructionVideosSection: React.FC = () => {
             transition={{ duration: 0.8, delay: idx * 0.12, ease: [0.22, 1, 0.36, 1] }}
             className="group relative rounded-3xl overflow-hidden bg-stone-100 dark:bg-[#14171A] border border-stone-200 dark:border-stone-800 shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between"
           >
-            {/* Thumbnail Box */}
+
             <div className="relative aspect-[16/9] w-full overflow-hidden bg-black/40">
               <LazyImage
                 src={vid.thumbnail}
@@ -55,7 +54,6 @@ export const ConstructionVideosSection: React.FC = () => {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent pointer-events-none" />
 
-              {/* Play Trigger Badge */}
               <button
                 onClick={() => setActiveVideo(vid)}
                 aria-label={`Play ${vid.title[language]}`}
@@ -64,7 +62,6 @@ export const ConstructionVideosSection: React.FC = () => {
                 <Play className="w-6 h-6 fill-current ml-1 text-[#111315]" />
               </button>
 
-              {/* Top Tags */}
               <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
                 <span className="px-3 py-1 rounded-full bg-black/70 backdrop-blur-md border border-white/20 text-white font-mono text-[10px] sm:text-xs uppercase tracking-wider">
                   {vid.category[language]}
@@ -75,14 +72,12 @@ export const ConstructionVideosSection: React.FC = () => {
                 </span>
               </div>
 
-              {/* Bottom Equipment Tag */}
               <div className="absolute bottom-3 left-4 right-4 flex items-center gap-2 text-white/90 font-mono text-[11px]">
                 <Wrench className="w-3.5 h-3.5 text-[#7EA2C4]" />
                 <span className="truncate">{vid.equipmentTag}</span>
               </div>
             </div>
 
-            {/* Video Meta Content */}
             <div className="p-5 sm:p-6 space-y-3">
               <h3 className="font-display font-bold text-base sm:text-lg uppercase text-neutral-900 dark:text-white leading-snug group-hover:text-[#5B7E9F] dark:group-hover:text-[#7EA2C4] transition-colors">
                 {vid.title[language]}
@@ -95,12 +90,10 @@ export const ConstructionVideosSection: React.FC = () => {
         ))}
       </div>
 
-      {/* Engineering Legal Notice */}
       <div className="mt-8 text-center font-mono text-[11px] sm:text-xs text-stone-500 dark:text-stone-400">
         {t.videos.engineeringNotice}
       </div>
 
-      {/* Video Modal Player */}
       <AnimatePresence>
         {activeVideo && (
           <motion.div
@@ -119,7 +112,7 @@ export const ConstructionVideosSection: React.FC = () => {
               className="relative w-full max-w-4xl bg-[#111315] border border-white/15 rounded-3xl overflow-hidden shadow-2xl"
               onClick={(e) => e.stopPropagation()}
             >
-              {/* Modal Bar */}
+
               <div className="flex items-center justify-between p-4 sm:p-5 border-b border-white/10 bg-white/5">
                 <div className="truncate pr-4">
                   <span className="font-mono text-xs text-[#7EA2C4] uppercase block">
@@ -138,7 +131,6 @@ export const ConstructionVideosSection: React.FC = () => {
                 </button>
               </div>
 
-              {/* Video Element */}
               <div className="aspect-video w-full bg-black">
                 <video
                   src={activeVideo.videoUrl}
@@ -151,7 +143,6 @@ export const ConstructionVideosSection: React.FC = () => {
                 </video>
               </div>
 
-              {/* Video Description */}
               <div className="p-4 sm:p-6 bg-white/5 border-t border-white/10 text-xs sm:text-sm text-stone-300">
                 {activeVideo.description[language]}
               </div>

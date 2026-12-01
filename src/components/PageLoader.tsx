@@ -6,8 +6,6 @@ import { SITE } from '@/content/site'
 import { COMMON_TEXT } from '@/content/texts'
 import { LOADER_KEY } from '@/lib/theme'
 
-// Лоадер по образцу: тёмный экран, компас, название и полоса загрузки.
-// Полоса показывает настоящие шаги: страница, шрифты, фото первого экрана. Без выдуманных «калибровок».
 const MIN_MS = 450
 const MAX_MS = 1400
 

@@ -24,7 +24,7 @@ export const FloatingActions: React.FC = () => {
       aria-label="Quick Actions"
       className="fixed bottom-6 right-4 sm:right-6 z-40 flex flex-col items-end gap-3 pointer-events-none"
     >
-      {/* 1. Fast Estimate / Contact Manager CTA Button */}
+
       <motion.button
         type="button"
         initial={{ opacity: 0, scale: 0.85, x: 20 }}
@@ -52,7 +52,6 @@ export const FloatingActions: React.FC = () => {
         <span className="sm:hidden font-semibold">{language === 'ru' ? 'Расчет' : 'Estimate'}</span>
       </motion.button>
 
-      {/* 2. Scroll to Top Button */}
       <AnimatePresence>
         {showScrollTop && (
           <motion.button
