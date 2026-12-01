@@ -21,10 +21,9 @@ export const FooterBento: React.FC = () => {
         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
         className="rounded-[28px] sm:rounded-[36px] bg-[#111315] text-white p-6 sm:p-10 lg:p-14 border border-stone-800 shadow-2xl space-y-10"
       >
-        {/* Top Grid: Brand + Office + Contacts */}
+
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 sm:gap-12 pb-10 border-b border-white/10">
-          
-          {/* Col 1: Brand & Identity (5 cols) */}
+
           <div className="lg:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-white text-[#111315] flex items-center justify-center font-display font-bold text-lg shadow-md">
@@ -69,7 +68,6 @@ export const FooterBento: React.FC = () => {
             </div>
           </div>
 
-          {/* Col 2: Showroom & Office (4 cols) */}
           <div className="lg:col-span-4 space-y-3 font-mono text-xs">
             <span className="text-[#7EA2C4] uppercase tracking-wider block font-bold">
               {t.footer.showroomTitle}
@@ -86,7 +84,6 @@ export const FooterBento: React.FC = () => {
             </div>
           </div>
 
-          {/* Col 3: Direct Line & Lead Button (3 cols) */}
           <div className="lg:col-span-3 space-y-3 font-mono text-xs">
             <span className="text-[#7EA2C4] uppercase tracking-wider block font-bold">
               {t.footer.contactsTitle}
@@ -125,10 +122,8 @@ export const FooterBento: React.FC = () => {
 
         </div>
 
-        {/* Middle Interactive Showroom Map */}
         <ShowroomMap />
 
-        {/* Bottom Legal Copyright Strip */}
         <div className="pt-6 flex flex-col sm:flex-row justify-between items-center text-[11px] font-mono text-stone-400 gap-4 border-t border-white/10">
           <span>{t.footer.copyright}</span>
           <div className="flex items-center gap-4">

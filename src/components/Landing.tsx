@@ -33,7 +33,6 @@ export function Landing({ variant }: { variant: VariantKey }) {
       </a>
       <PageLoader />
       <Header />
-      {/* Разметка schema.org: организация, услуги с ценами, проекты (src/lib/seo.ts). FAQPage — в блоке вопросов. */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
       <main id="main">
         <Hero variant={variant} />

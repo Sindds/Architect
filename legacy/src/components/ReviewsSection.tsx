@@ -14,7 +14,7 @@ export const ReviewsSection: React.FC = () => {
 
   return (
     <section id="reviews" className="py-20 sm:py-28 px-4 sm:px-6 md:px-8 max-w-[1500px] mx-auto w-full">
-      {/* Header with entrance/exit animation */}
+
       <motion.div
         initial={{ opacity: 0, y: 35 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -35,7 +35,6 @@ export const ReviewsSection: React.FC = () => {
           {t.reviews.subtitle}
         </p>
 
-        {/* Rating Score Badge */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-600 dark:text-amber-400 font-mono text-xs">
           <div className="flex text-amber-500">
             {[...Array(5)].map((_, i) => (
@@ -46,7 +45,6 @@ export const ReviewsSection: React.FC = () => {
         </div>
       </motion.div>
 
-      {/* Reviews Cards */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
         {reviews.map((rev, idx) => (
           <motion.div
@@ -57,7 +55,7 @@ export const ReviewsSection: React.FC = () => {
             transition={{ duration: 0.8, delay: idx * 0.12, ease: [0.22, 1, 0.36, 1] }}
             className="rounded-3xl p-6 sm:p-7 bg-stone-50 dark:bg-[#14171A] border border-stone-200 dark:border-stone-800 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between space-y-6"
           >
-            {/* Top Author & Villa Bar */}
+
             <div className="space-y-4">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
@@ -83,7 +81,6 @@ export const ReviewsSection: React.FC = () => {
                 </span>
               </div>
 
-              {/* Location & Villa Meta */}
               <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-stone-500 dark:text-stone-400 pt-1">
                 <span className="flex items-center gap-1">
                   <MapPin className="w-3 h-3 text-[#5B7E9F]" />
@@ -95,7 +92,6 @@ export const ReviewsSection: React.FC = () => {
                 </span>
               </div>
 
-              {/* Villa Photo Thumbnail with Video Action if available */}
               <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden bg-stone-200 dark:bg-stone-800">
                 <LazyImage
                   src={rev.villaPhoto}
@@ -117,13 +113,11 @@ export const ReviewsSection: React.FC = () => {
                 </div>
               </div>
 
-              {/* Review Text */}
               <p className="text-xs sm:text-sm text-stone-700 dark:text-stone-300 leading-relaxed italic">
                 {rev.text[language]}
               </p>
             </div>
 
-            {/* Bottom Stars */}
             <div className="pt-4 border-t border-stone-200 dark:border-stone-800 flex items-center justify-between">
               <div className="flex text-amber-500">
                 {[...Array(rev.rating)].map((_, i) => (
@@ -138,7 +132,6 @@ export const ReviewsSection: React.FC = () => {
         ))}
       </div>
 
-      {/* Video Modal Player */}
       <AnimatePresence>
         {activeVideoUrl && (
           <motion.div

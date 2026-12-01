@@ -9,7 +9,6 @@ const CLEAN_PARAMS = [...UTM_KEYS, 'v', 'project', 'calc']
 
 export function GET() {
   const body = [
-    // Всем роботам, включая поисковых ассистентов ИИ (YandexGPT, GPTBot, ClaudeBot, PerplexityBot, Google-Extended).
     'User-agent: *',
     'Allow: /',
     // Личные ссылки на сметы после заявки: живут 7 дней, в выдаче им не место.

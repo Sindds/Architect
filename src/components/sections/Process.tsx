@@ -24,7 +24,6 @@ export function Process() {
       <div className="shell py-16 sm:py-24">
         <SectionHead id="process-title" copy={COPY.sections.process} lead={lead} />
 
-        {/* Диаграмма сроков: ширина отрезка пропорциональна длительности этапа */}
         <div className="mt-12 hidden lg:block" aria-hidden>
           <div className="flex h-11 gap-1">
             {STEPS.map((s, i) => (

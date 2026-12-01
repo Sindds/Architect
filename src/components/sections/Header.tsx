@@ -85,7 +85,6 @@ export function Header() {
           <MessageCircle aria-hidden className="size-5" strokeWidth={1.6} />
         </button>
         <ThemeToggle className={iconBtn} />
-        {/* Кнопка обещает расчёт — ведёт в калькулятор, а не в форму звонка. */}
         <a href="#calculator" className={`btn hidden whitespace-nowrap lg:inline-flex ${glass ? 'btn-light' : 'btn-primary'}`}>
           {T.calculate}
           <span className="btn-dot">

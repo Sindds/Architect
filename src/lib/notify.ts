@@ -4,7 +4,7 @@ import { SOURCE_LABELS } from './leads/record'
 
 /**
  * Текст уведомления: номер заявки, источник, вариант и где она сохранена — ссылка на карточку в CRM.
- * Имени и телефона нет (152-ФЗ, правило 7 CLAUDE.md); текст ошибок хранилищ — только в журнале сервера.
+ * Имени и телефона нет; текст ошибок хранилищ — только в журнале сервера.
  */
 export function leadNotificationText(id: number, source: LeadSource, variant?: string, results: SinkResult[] = []): string {
   const lines = [`Новая заявка №${id}. Источник: ${SOURCE_LABELS[source]}. Вариант: ${variant ?? 'default'}.`]

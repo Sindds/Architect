@@ -16,7 +16,7 @@ const ProjectModal = dynamic(() => import('./modals/ProjectModal').then((m) => m
 const LeadModal = dynamic(() => import('./modals/LeadModal').then((m) => m.LeadModal), { ssr: false })
 
 export interface LeadRequest {
-  /** Заголовок формы = текст нажатой кнопки (правило CTA, CONTENT-SPEC §4). */
+  /** Заголовок формы = текст нажатой кнопки. */
   title: string
   source: LeadSource
   context?: string

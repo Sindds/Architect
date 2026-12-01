@@ -145,7 +145,7 @@ export const ShowroomMap: React.FC = () => {
 
   return (
     <div className="space-y-4">
-      {/* Header Bar */}
+
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 font-mono text-xs">
         <div className="flex items-center gap-2.5">
           <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
@@ -157,7 +157,6 @@ export const ShowroomMap: React.FC = () => {
           </span>
         </div>
 
-        {/* Action Link: Direct to Yandex Maps */}
         <div className="flex items-center gap-2">
           <a
             href={YANDEX_ROUTE_URL}
@@ -184,15 +183,13 @@ export const ShowroomMap: React.FC = () => {
         </div>
       </div>
 
-      {/* Main Map Box — Clean, Light, Native Yandex Map (No dark filters, No unrequested buttons) */}
       <div className="w-full h-80 sm:h-96 lg:h-[420px] rounded-2xl sm:rounded-3xl overflow-hidden border border-stone-800 relative bg-[#E8E8E8] shadow-2xl">
-        {/* JS API Map Container */}
+
         <div
           ref={mapContainerRef}
           className={`w-full h-full ${useIframeFallback ? 'hidden' : 'block'}`}
         />
 
-        {/* Widget iframe fallback (guaranteed to render if JS API blocked) */}
         {useIframeFallback && (
           <iframe
             src={YANDEX_WIDGET_IFRAME_URL}
@@ -206,7 +203,6 @@ export const ShowroomMap: React.FC = () => {
           />
         )}
 
-        {/* Small Address Floating Badge in Bottom Left */}
         <div className="absolute bottom-4 left-4 sm:bottom-6 sm:left-6 z-10 max-w-xs bg-white/95 backdrop-blur-md p-3.5 rounded-2xl border border-stone-200/90 shadow-xl text-stone-900 pointer-events-auto">
           <div className="flex items-center gap-1.5 font-mono text-[10px] text-[#fc3f1d] uppercase font-bold tracking-wider mb-1">
             <MapPin className="w-3.5 h-3.5 text-[#fc3f1d]" />

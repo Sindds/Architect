@@ -48,7 +48,7 @@ export const Navbar: React.FC = () => {
 
   return (
     <>
-      {/* Floating Capsule Header */}
+
       <header
         id="main-header"
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 pointer-events-none ${
@@ -64,7 +64,7 @@ export const Navbar: React.FC = () => {
               : 'bg-black/55 backdrop-blur-md border border-white/15 text-white'
           }`}
         >
-          {/* Brand Logo */}
+
           <a
             href="#"
             className="flex items-center gap-1.5 sm:gap-2.5 group focus:outline-none shrink-0"
@@ -93,7 +93,6 @@ export const Navbar: React.FC = () => {
             </div>
           </a>
 
-          {/* Desktop Navigation Links with Anti-Clipping whitespace-nowrap */}
           <nav className="hidden lg:flex items-center gap-1 xl:gap-1.5 text-xs font-medium shrink-0">
             {navLinks.map((link) => (
               <a
@@ -114,9 +113,8 @@ export const Navbar: React.FC = () => {
             ))}
           </nav>
 
-          {/* Right Action Tools: Currency, Language, Theme & CTAs */}
           <div className="flex items-center gap-1 sm:gap-2 shrink-0">
-            {/* Currency Switcher (Hidden on small mobile, accessible in mobile drawer) */}
+
             <div className="relative hidden md:block">
               <button
                 onClick={() => setCurrencyMenuOpen(!currencyMenuOpen)}
@@ -164,7 +162,6 @@ export const Navbar: React.FC = () => {
               </AnimatePresence>
             </div>
 
-            {/* Language Switch */}
             <button
               onClick={toggleLanguage}
               className={`flex items-center gap-1 px-2 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-mono font-bold transition whitespace-nowrap shrink-0 ${
@@ -179,7 +176,6 @@ export const Navbar: React.FC = () => {
               <span className="uppercase text-[10px] sm:text-[11px] leading-none">{language}</span>
             </button>
 
-            {/* Theme Switch (Always visible on mobile & desktop) */}
             <button
               onClick={toggleTheme}
               className={`inline-flex items-center justify-center p-1.5 sm:p-2 rounded-full text-xs transition shrink-0 min-w-[32px] min-h-[32px] sm:min-w-[36px] sm:min-h-[36px] ${
@@ -201,7 +197,6 @@ export const Navbar: React.FC = () => {
               )}
             </button>
 
-            {/* Call button (ultra wide desktop) */}
             <a
               href={`tel:${brand.phone.replace(/[^+\d]/g, '')}`}
               className={`hidden 2xl:flex items-center gap-1.5 text-xs font-mono font-medium px-2.5 py-1.5 rounded-full transition whitespace-nowrap shrink-0 ${
@@ -214,7 +209,6 @@ export const Navbar: React.FC = () => {
               <span className="whitespace-nowrap">{brand.phone}</span>
             </a>
 
-            {/* Appointment Booking Button (Desktop) */}
             <motion.button
               whileTap={{ scale: 0.95 }}
               whileHover={{ scale: 1.02 }}
@@ -232,7 +226,6 @@ export const Navbar: React.FC = () => {
               </span>
             </motion.button>
 
-            {/* Primary Consultation Action Button - Perfectly proportioned on PC and mobile */}
             <motion.button
               whileTap={{ scale: 0.95 }}
               whileHover={{ scale: 1.03 }}
@@ -252,7 +245,6 @@ export const Navbar: React.FC = () => {
               <ArrowUpRight className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" />
             </motion.button>
 
-            {/* Mobile Menu Trigger */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className={`lg:hidden p-1.5 sm:p-2 rounded-full transition min-w-[34px] min-h-[34px] sm:min-w-[40px] sm:min-h-[40px] flex items-center justify-center shrink-0 z-10 ${
@@ -268,7 +260,6 @@ export const Navbar: React.FC = () => {
         </div>
       </header>
 
-      {/* Mobile Drawer Overlay */}
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
@@ -339,7 +330,6 @@ export const Navbar: React.FC = () => {
                 ))}
               </nav>
 
-              {/* Dedicated Mobile Theme & Appearance Switch Row */}
               <div className="p-3 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-between">
                 <div className="flex items-center gap-2">
                   {activeTheme === 'dark' ? (

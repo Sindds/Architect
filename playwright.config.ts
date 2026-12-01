@@ -3,7 +3,6 @@ import path from 'node:path'
 import { defineConfig, devices } from '@playwright/test'
 
 const PORT = 3100
-/** Папка, куда тестовый сервер пишет заявки: e2e проверяет, что заявка дошла с именем и телефоном. */
 /** Минимальное время заполнения формы на тестовом сервере (в работе — 3 с): тесты форм ждут меньше. */
 export const E2E_MIN_FILL_MS = 1000
 export const E2E_LEADS_DIR = path.join(process.cwd(), 'test-results', 'leads')

@@ -12,7 +12,7 @@ export const RoadmapBento: React.FC = () => {
       id="roadmap"
       className="w-full py-16 sm:py-24 px-4 sm:px-6 md:px-8 max-w-7xl mx-auto border-t border-stone-200/80 dark:border-stone-800/80"
     >
-      {/* 12-Col Section Header */}
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-12 sm:mb-16">
         <motion.div
           initial={{ opacity: 0, x: -20 }}
@@ -45,7 +45,6 @@ export const RoadmapBento: React.FC = () => {
         </motion.div>
       </div>
 
-      {/* 5-Stage Architectural Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
         {ROADMAP_STEPS.map((s, idx) => {
           const isFinal = idx === 4;
@@ -97,7 +96,6 @@ export const RoadmapBento: React.FC = () => {
                 </p>
               </div>
 
-              {/* Deliverable Result */}
               <div
                 className={`mt-6 pt-4 border-t text-[11px] font-mono ${
                   isFinal

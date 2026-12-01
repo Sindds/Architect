@@ -84,7 +84,7 @@ export const ContactModal: React.FC = () => {
             className="relative w-full max-w-lg bg-white dark:bg-[#121519] rounded-3xl border border-stone-200 dark:border-stone-800 shadow-2xl p-6 sm:p-8 overflow-hidden my-auto"
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Close button */}
+
             <motion.button
               whileTap={{ scale: 0.9 }}
               onClick={handleClose}
@@ -122,7 +122,6 @@ export const ContactModal: React.FC = () => {
                     )}
                   </div>
 
-                  {/* Inputs */}
                   <div className="space-y-4">
                     <div>
                       <label className="block text-xs font-mono uppercase text-stone-500 mb-1">
@@ -170,7 +169,6 @@ export const ContactModal: React.FC = () => {
                       )}
                     </div>
 
-                    {/* Preferred Messenger */}
                     <div>
                       <label className="block text-xs font-mono uppercase text-stone-500 mb-2">
                         {t.modal.preferredMessenger}
@@ -198,7 +196,6 @@ export const ContactModal: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Submit CTA */}
                   <motion.button
                     type="submit"
                     disabled={isSubmitting}

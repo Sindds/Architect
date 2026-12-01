@@ -1,20 +1,5 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Прототип ARCLINE
 
-# Run and deploy your AI Studio app
+Архивная версия на Vite и React. Основное приложение, команды запуска и настройки приёма заявок описаны в [README проекта](../README.md).
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/6314b21c-22e5-45a6-b5d1-f8b5954e796b
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+В прототипе формы имитируют отправку, а часть изображений использует пути к исходным файлам. Компонент TeamSection пуст, поэтому отдельная сборка прототипа требует доработки.

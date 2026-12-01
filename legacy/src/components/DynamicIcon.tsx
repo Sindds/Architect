@@ -25,7 +25,6 @@ export const DynamicIcon: React.FC<DynamicIconProps> = ({
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
     .join('');
 
-  // Find component in lucide-react exports
   const IconComponent = (LucideIcons as Record<string, any>)[formattedName] ||
     (LucideIcons as Record<string, any>)[name] ||
     LucideIcons.Sparkles;

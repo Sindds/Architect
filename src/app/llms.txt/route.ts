@@ -6,8 +6,6 @@ import { formatDays, formatDaysFrom, formatMln, formatMlnFrom, groupDigits } fro
 import { minCalc, minPriceFor, projectPrice } from '@/lib/pricing'
 import { SEO, SITE_URL } from '@/lib/seo'
 
-// llms.txt (llmstxt.org): сводка сайта в Markdown для ИИ-ассистентов и поисковых ИИ — Алисы, YandexGPT, ChatGPT,
-// Perplexity, Claude. Все цифры — из того же контента и pricing.ts, что и страница, поэтому не расходятся с ней.
 export const dynamic = 'force-static'
 
 const plain = (s: string) => s.replace(/ /g, ' ')

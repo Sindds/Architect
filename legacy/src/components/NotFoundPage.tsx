@@ -28,7 +28,7 @@ export const NotFoundPage: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-stone-100 dark:bg-[#0B0C0E] text-neutral-900 dark:text-white flex flex-col justify-between selection:bg-[#5B7E9F] selection:text-white">
-      {/* Top Bar Navigation */}
+
       <header className="w-full max-w-7xl mx-auto px-4 sm:px-6 py-6 flex items-center justify-between">
         <button
           onClick={() => navigateTo('home')}
@@ -80,11 +80,9 @@ export const NotFoundPage: React.FC = () => {
         </div>
       </header>
 
-      {/* Main Content */}
       <main className="w-full max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 flex-1 flex flex-col justify-center">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          
-          {/* Left Column: 404 Presentation */}
+
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
@@ -129,7 +127,6 @@ export const NotFoundPage: React.FC = () => {
             </div>
           </motion.div>
 
-          {/* Right Column: Interactive Order Request Form */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -188,7 +185,6 @@ export const NotFoundPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Area selector */}
                   <div>
                     <label className="block text-xs font-mono uppercase text-stone-500 mb-1.5">
                       {t.notFound.labelArea}
@@ -211,7 +207,6 @@ export const NotFoundPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Style selector */}
                   <div>
                     <label className="block text-xs font-mono uppercase text-stone-500 mb-1.5">
                       {t.notFound.labelStyle}
@@ -239,7 +234,6 @@ export const NotFoundPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Preferred Messenger */}
                   <div>
                     <label className="block text-xs font-mono uppercase text-stone-500 mb-1.5">
                       {t.modal.preferredMessenger}
@@ -266,7 +260,6 @@ export const NotFoundPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Notes / Wishes */}
                   <div>
                     <label className="block text-xs font-mono uppercase text-stone-500 mb-1">
                       {t.notFound.labelNotes}
@@ -336,7 +329,6 @@ export const NotFoundPage: React.FC = () => {
         </div>
       </main>
 
-      {/* Footer Strip */}
       <footer className="w-full max-w-7xl mx-auto px-4 sm:px-6 py-6 border-t border-stone-200 dark:border-stone-800 text-xs font-mono text-stone-500 flex flex-col sm:flex-row items-center justify-between gap-2">
         <span>© 2026 ARCLINE ESTATE</span>
         <button onClick={() => navigateTo('home')} className="hover:text-black dark:hover:text-white underline">

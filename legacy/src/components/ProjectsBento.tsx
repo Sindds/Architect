@@ -43,7 +43,7 @@ export const ProjectsBento: React.FC<ProjectsBentoProps> = ({ onSelectVillaForCa
       id="projects"
       className="w-full py-16 sm:py-24 px-4 sm:px-6 md:px-8 max-w-7xl mx-auto border-t border-stone-200/80 dark:border-stone-800/80"
     >
-      {/* 12-Col Header with Slider Arrows */}
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end mb-10 sm:mb-14">
         <motion.div
           initial={{ opacity: 0, x: -25 }}
@@ -76,7 +76,6 @@ export const ProjectsBento: React.FC<ProjectsBentoProps> = ({ onSelectVillaForCa
         </motion.div>
       </div>
 
-      {/* Style Filter Tabs */}
       <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 mb-8 sm:mb-10">
         {[
           { id: 'fachwerk', label: t.projects.filterFachwerk },
@@ -103,10 +102,8 @@ export const ProjectsBento: React.FC<ProjectsBentoProps> = ({ onSelectVillaForCa
         ))}
       </div>
 
-      {/* Bento Showcase Container (12 cols) */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        
-        {/* Left (7 cols): Large Architectural Photography */}
+
         <div className="lg:col-span-7 space-y-4">
           <div className="relative rounded-3xl overflow-hidden aspect-[4/3] sm:aspect-[16/10] bg-stone-950 border border-stone-200 dark:border-stone-800 shadow-lg group">
             <LazyImage
@@ -122,7 +119,6 @@ export const ProjectsBento: React.FC<ProjectsBentoProps> = ({ onSelectVillaForCa
               className="w-full h-full object-cover object-center"
             />
 
-            {/* Gradient & Tags Overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/20 pointer-events-none" />
 
             <div className="absolute top-4 left-4 flex flex-wrap items-center gap-2">
@@ -144,7 +140,6 @@ export const ProjectsBento: React.FC<ProjectsBentoProps> = ({ onSelectVillaForCa
             </div>
           </div>
 
-          {/* Photo Switcher Strip */}
           <div className="grid grid-cols-2 gap-3">
             <button
               onClick={() => setActivePhotoType('main')}
@@ -196,7 +191,6 @@ export const ProjectsBento: React.FC<ProjectsBentoProps> = ({ onSelectVillaForCa
           </div>
         </div>
 
-        {/* Right (5 cols): Specifications & Direct Calculator Action */}
         <AnimatePresence mode="wait">
           <motion.div
             key={currentVilla.id}
@@ -223,7 +217,6 @@ export const ProjectsBento: React.FC<ProjectsBentoProps> = ({ onSelectVillaForCa
               </p>
             </div>
 
-            {/* Quick Metrics Bar */}
             <div className="grid grid-cols-3 gap-2 py-3 border-y border-stone-200 dark:border-stone-800 text-center">
               <div>
                 <div className="font-mono text-base sm:text-lg font-bold text-neutral-900 dark:text-white">
@@ -245,7 +238,6 @@ export const ProjectsBento: React.FC<ProjectsBentoProps> = ({ onSelectVillaForCa
               </div>
             </div>
 
-            {/* Hairline Specification Rows */}
             <div className="space-y-2.5 text-xs font-mono">
               <div className="flex justify-between py-1.5 border-b border-stone-200/70 dark:border-stone-800/70 gap-4">
                 <span className="text-stone-500 shrink-0">
@@ -284,7 +276,6 @@ export const ProjectsBento: React.FC<ProjectsBentoProps> = ({ onSelectVillaForCa
               </div>
             </div>
 
-            {/* Price & Action Buttons */}
             <div className="pt-2 space-y-3">
               <div className="flex items-baseline justify-between">
                 <div>

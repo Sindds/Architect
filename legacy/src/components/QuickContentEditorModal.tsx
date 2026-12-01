@@ -92,7 +92,7 @@ export const QuickContentEditorModal: React.FC = () => {
           exit={{ opacity: 0, scale: 0.95, y: 20 }}
           className="relative w-full max-w-6xl h-[92vh] flex flex-col bg-[#111315] text-stone-100 rounded-2xl sm:rounded-3xl border border-stone-800 shadow-2xl overflow-hidden font-sans"
         >
-          {/* Header Bar */}
+
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 sm:p-6 border-b border-stone-800 bg-[#16181C]">
             <div>
               <div className="flex items-center gap-2.5">
@@ -111,7 +111,6 @@ export const QuickContentEditorModal: React.FC = () => {
               </p>
             </div>
 
-            {/* Actions */}
             <div className="flex flex-wrap items-center gap-2">
               <button
                 type="button"
@@ -154,7 +153,6 @@ export const QuickContentEditorModal: React.FC = () => {
                 </button>
               )}
 
-              {/* Logout Button */}
               <button
                 type="button"
                 onClick={logout}
@@ -176,7 +174,6 @@ export const QuickContentEditorModal: React.FC = () => {
             </div>
           </div>
 
-          {/* Section Navigation Tabs */}
           <div className="flex items-center gap-1 p-2 px-4 sm:px-6 bg-[#131518] border-b border-stone-800/80 overflow-x-auto no-scrollbar font-mono text-xs">
             {[
               { id: 'hero', label: '1. Главный экран', icon: Sparkles },
@@ -209,9 +206,8 @@ export const QuickContentEditorModal: React.FC = () => {
             })}
           </div>
 
-          {/* Scrollable Form Body */}
           <div className="flex-1 overflow-y-auto p-4 sm:p-6 md:p-8 space-y-8">
-            {/* 1. HERO TAB */}
+
             {activeTab === 'hero' && (
               <div className="space-y-6 max-w-4xl">
                 <div className="border-b border-stone-800 pb-3">
@@ -275,7 +271,6 @@ export const QuickContentEditorModal: React.FC = () => {
                     />
                   </div>
 
-                  {/* Hero Background Image */}
                   <div className="p-4 rounded-2xl bg-stone-900 border border-stone-800 space-y-3">
                     <label className="block text-xs font-mono text-[#7EA2C4] uppercase font-bold">
                       Фоновое изображение первого экрана (Hero Background)
@@ -342,7 +337,6 @@ export const QuickContentEditorModal: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* 4 Hero Stats */}
                   <div className="space-y-3 pt-2">
                     <label className="block text-xs font-mono text-stone-400 uppercase font-bold">
                       4 ключевые плашки-метрики Hero
@@ -385,7 +379,6 @@ export const QuickContentEditorModal: React.FC = () => {
               </div>
             )}
 
-            {/* 2. ABOUT TAB */}
             {activeTab === 'about' && (
               <div className="space-y-6 max-w-4xl">
                 <div className="border-b border-stone-800 pb-3">
@@ -432,7 +425,6 @@ export const QuickContentEditorModal: React.FC = () => {
                     />
                   </div>
 
-                  {/* Metrics */}
                   <div className="space-y-3 pt-2">
                     <label className="block text-xs font-mono text-stone-400 uppercase font-bold">
                       4 метрики в полосе
@@ -468,7 +460,6 @@ export const QuickContentEditorModal: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Sub cards with icons */}
                   <div className="space-y-3 pt-2">
                     <label className="block text-xs font-mono text-stone-400 uppercase font-bold">
                       Карточки технологий (Purbond и Hundegger)
@@ -531,7 +522,6 @@ export const QuickContentEditorModal: React.FC = () => {
               </div>
             )}
 
-            {/* 3. ENGINEERING TAB */}
             {activeTab === 'engineering' && (
               <div className="space-y-6 max-w-5xl">
                 <div className="border-b border-stone-800 pb-3">
@@ -658,7 +648,6 @@ export const QuickContentEditorModal: React.FC = () => {
               </div>
             )}
 
-            {/* 4. VILLAS TAB */}
             {activeTab === 'villas' && (
               <div className="space-y-6 max-w-5xl">
                 <div className="border-b border-stone-800 pb-3">
@@ -699,9 +688,8 @@ export const QuickContentEditorModal: React.FC = () => {
                         </div>
                       </div>
 
-                      {/* Images Row */}
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                        {/* Main Image */}
+
                         <div className="p-3 rounded-xl bg-stone-950 border border-stone-800 space-y-2">
                           <span className="text-xs font-mono text-stone-300 font-bold block">
                             Главное фото (Экстерьер)
@@ -724,7 +712,6 @@ export const QuickContentEditorModal: React.FC = () => {
                           />
                         </div>
 
-                        {/* Secondary Image */}
                         <div className="p-3 rounded-xl bg-stone-950 border border-stone-800 space-y-2">
                           <span className="text-xs font-mono text-stone-300 font-bold block">
                             Второе фото (Интерьер)
@@ -748,7 +735,6 @@ export const QuickContentEditorModal: React.FC = () => {
                         </div>
                       </div>
 
-                      {/* Specs and Tagline */}
                       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                         <div>
                           <label className="block text-[10px] font-mono text-stone-400 mb-1">
@@ -818,7 +804,6 @@ export const QuickContentEditorModal: React.FC = () => {
               </div>
             )}
 
-            {/* 5. CASES TAB */}
             {activeTab === 'cases' && (
               <div className="space-y-6 max-w-5xl">
                 <div className="border-b border-stone-800 pb-3">
@@ -913,7 +898,6 @@ export const QuickContentEditorModal: React.FC = () => {
               </div>
             )}
 
-            {/* 6. TEAM TAB */}
             {activeTab === 'team' && (
               <div className="space-y-6 max-w-5xl">
                 <div className="border-b border-stone-800 pb-3">
@@ -1000,7 +984,6 @@ export const QuickContentEditorModal: React.FC = () => {
               </div>
             )}
 
-            {/* 7. REVIEWS TAB */}
             {activeTab === 'reviews' && (
               <div className="space-y-6 max-w-5xl">
                 <div className="border-b border-stone-800 pb-3">
@@ -1104,7 +1087,6 @@ export const QuickContentEditorModal: React.FC = () => {
               </div>
             )}
 
-            {/* 8. CONTACTS & FOOTER TAB */}
             {activeTab === 'contacts' && (
               <div className="space-y-6 max-w-4xl">
                 <div className="border-b border-stone-800 pb-3">
@@ -1237,7 +1219,6 @@ export const QuickContentEditorModal: React.FC = () => {
               </div>
             )}
 
-            {/* 9. SECURITY TAB */}
             {activeTab === 'security' && (
               <div className="space-y-6 max-w-4xl">
                 <div className="border-b border-stone-800 pb-3">
@@ -1317,7 +1298,6 @@ export const QuickContentEditorModal: React.FC = () => {
             )}
           </div>
 
-          {/* Footer Bar */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 px-6 border-t border-stone-800 bg-[#141619] text-xs font-mono">
             <div className="flex items-center gap-2 text-stone-400">
               <span className="w-2 h-2 rounded-full bg-emerald-400" />
